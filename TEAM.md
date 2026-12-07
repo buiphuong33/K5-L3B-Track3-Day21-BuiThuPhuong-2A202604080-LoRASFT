@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: BuiThuPhuong (cá nhân) · Lớp: L3B · Repo: K5-L3B-Track3-Day21-BuiThuPhuong-2A202604080-LoRASFT
 
-| STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
-|---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| STT | Họ và tên                    | MSSV        | Vai trò             | Đã nộp link LMS |
+| --- | ---------------------------- | ----------- | ------------------- | --------------- |
+| 1   | Bùi Thu Phương (trưởng nhóm) | 2A202604080 | Làm toàn bộ bài lab | có              |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## BuiThuPhuong-2A202604080
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1 / CP2 / CP3 / CP4
+- Đã làm gì: Chạy test và mask audit trên máy cá nhân, viết nhận xét mask audit. Train adapter LoRA (r=16, α=32, all-linear) trên Colab T4, so sánh base với adapted trên cùng dev task IDs, export GGUF và chạy lại dev slice. Viết báo cáo REPORT.
+- Đóng góp: 100%
